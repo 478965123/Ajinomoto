@@ -1,0 +1,4 @@
+firstName,lastName,registrationDate,phone,email,allergies,isActive,status
+พรชัย,ภักดีธรรม,2025-10-15,081-234-5678,pornchai@email.com,ถั่วลิสง,true,passed
+อรทัย,วิริยะวงศ์,2025-10-16,082-345-6789,orathai@email.com,,true,passed
+พชร,กิตติสาร,2025-10-17,083-456-7890,pachon@email.com,กุ้ง ปู,false,pending
